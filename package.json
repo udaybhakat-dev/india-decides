@@ -1,0 +1,20 @@
+{
+  "name": "india-decides",
+  "version": "1.0.0",
+  "description": "India Decides: The Choices That Shaped a Nation — multiplayer policy-decision simulation",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "seed": "node seed/seed.js",
+    "dev": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1"
+  },
+  "license": "MIT"
+}
